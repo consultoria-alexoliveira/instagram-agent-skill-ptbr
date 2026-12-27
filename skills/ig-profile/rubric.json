@@ -1,0 +1,91 @@
+{
+  "version": "1.0",
+  "total": 100,
+  "note": "Doze itens. Avalie cada um com honestidade: nota generosa não ajuda ninguém. A maioria dos perfis fica entre 30 e 50 na primeira passada. Os pesos são de propósito: o campo de nome, a primeira linha da bio e os três fixados valem mais que a foto, porque são o que um desconhecido vindo de um Reel processa antes de decidir seguir.",
+  "items": [
+    {
+      "id": "name_field",
+      "name": "campo de nome",
+      "points": 12,
+      "full_marks": "O campo de nome (30 caracteres, a linha em negrito, não o @) traz o nome e o que a pessoa faz em palavras que se buscam: 'Dani Reis | Propostas'. A busca do Instagram lê este campo, e a maioria das contas o desperdiça só com um nome.",
+      "common_fail": "Só um nome, ou um nome com emoji."
+    },
+    {
+      "id": "bio_first_line",
+      "name": "bio, 1ª linha",
+      "points": 12,
+      "full_marks": "A linha um diz para quem é e o que muda para essa pessoa, nas palavras dela. Não um cargo, não uma lista de adjetivos, não três emojis separados por barras.",
+      "common_fail": "'Empreendedor | Amante de café | Pai de pet'."
+    },
+    {
+      "id": "bio_body",
+      "name": "bio, corpo",
+      "points": 8,
+      "full_marks": "O resto dos 150 caracteres traz uma prova ou uma oferta específica, e se lê como frase, não como lista separada por barras.",
+      "common_fail": "Sopa de palavras-chave, ou espaço vazio."
+    },
+    {
+      "id": "pinned_three",
+      "name": "três fixados",
+      "points": 10,
+      "full_marks": "Três posts fixados no topo da grade com três funções diferentes: a melhor prova, a explicação mais clara da oferta e a melhor apresentação da pessoa. Não os três mais vistos por acaso.",
+      "common_fail": "Nada fixado, então o topo da grade é o que foi postado por último."
+    },
+    {
+      "id": "link",
+      "name": "link",
+      "points": 8,
+      "full_marks": "Um destino que cumpre o que a bio acabou de prometer. São permitidos até cinco; mais de dois é um cardápio, e cardápio converte menos que uma porta.",
+      "common_fail": "Uma árvore de links com onze opções, ou nenhum link."
+    },
+    {
+      "id": "highlights",
+      "name": "destaques",
+      "points": 8,
+      "full_marks": "De quatro a seis destaques com nomes das perguntas que um comprador faz: Preços, Resultados, Como funciona, Sobre. Capas padronizadas. Nada com mais de um ano na frente.",
+      "common_fail": "'Aleatório', 'Vida', 'Favoritos', ou 14 destaques sem ordem."
+    },
+    {
+      "id": "grid_legibility",
+      "name": "leitura da grade",
+      "points": 8,
+      "full_marks": "As nove primeiras capas são legíveis em miniatura e dizem do que é a conta sem nenhum toque. Capas de Reel escolhidas de propósito, não deixadas no primeiro quadro.",
+      "common_fail": "Nove capas de um rosto no meio da fala, sem texto."
+    },
+    {
+      "id": "photo",
+      "name": "foto",
+      "points": 6,
+      "full_marks": "O rosto ocupa cerca de 60% de um círculo que aparece com uns 40 pixels. Olhos visíveis, tirada nos últimos dois anos, fundo que não compete.",
+      "common_fail": "Foto de corpo inteiro, logotipo numa marca pessoal, ou selfie num quarto escuro."
+    },
+    {
+      "id": "handle",
+      "name": "@ da conta",
+      "points": 6,
+      "full_marks": "Legível, dá para dizer em voz alta e é o mesmo das outras redes. Sem sublinhados em sequência nem números no lugar de letras.",
+      "common_fail": "Um @ que ninguém consegue escrever depois de ouvir uma vez."
+    },
+    {
+      "id": "category_contact",
+      "name": "categoria e contato",
+      "points": 6,
+      "full_marks": "Conta profissional com categoria que combina com a oferta e botões de contato que funcionam. Um e-mail que é lido, não o de 2019.",
+      "common_fail": "Conta pessoal, sem insights e sem botão de contato."
+    },
+    {
+      "id": "recent_activity",
+      "name": "atividade recente",
+      "points": 10,
+      "full_marks": "Postou nos últimos sete dias e respondeu aos comentários do post mais recente. Conta cujo último post foi em março parece fechada.",
+      "common_fail": "Um buraco de cinco semanas, ou uma parede de comentários sem resposta."
+    },
+    {
+      "id": "story_presence",
+      "name": "presença nos stories",
+      "points": 6,
+      "full_marks": "Um story no ar agora, ou pelo menos na maioria dos dias. É a diferença entre um perfil e uma pessoa.",
+      "common_fail": "Nunca há o anel colorido."
+    }
+  ]
+}
